@@ -5223,25 +5223,24 @@
     "latitude": 35.33320296,
     "longitude": 25.09570064,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:30 – 08:30",
+    "status": "open",
+    "closesAt": "08:30:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:30:00",
+        "periods": [
+          {
+            "opens_at": "08:30:00",
+            "closes_at": "08:30:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -7857,25 +7856,24 @@
     "latitude": 37.94272088,
     "longitude": 23.64997668,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 20:00",
+    "status": "open",
+    "closesAt": "20:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "20:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "20:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -10451,25 +10449,24 @@
     "latitude": 39.16382884,
     "longitude": 23.48669766,
     "isFrequentDuty": false,
-    "operatingHours": "00:00 – 09:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "09:00 – 09:00",
+    "status": "open",
+    "closesAt": "09:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "09:00:00",
+        "periods": [
+          {
+            "opens_at": "09:00:00",
+            "closes_at": "09:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -10765,12 +10762,23 @@
     "latitude": 38.39002539,
     "longitude": 21.8202859,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
-      "today": {},
+      "today": {
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
+      },
       "tomorrow": {
         "is_on_duty": true,
         "closes_at": "08:00:00",
@@ -17573,25 +17581,24 @@
     "latitude": 40.62308922,
     "longitude": 23.56115986,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 23:00",
+    "status": "open",
+    "closesAt": "23:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "23:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -19778,35 +19785,34 @@
   {
     "id": "GD1hvQQ5T8-x77xRLhVW2Q",
     "handle": "bernhardt-romeou-linda-h-skripero",
-    "name": "BERNHARDT ROMEOU LINDA H",
-    "address": "Σκριπερό",
+    "name": "Bernhardt - Romeou Linda H.",
+    "address": "Γαρδελάδες & Εθνική Οδός Παλαιοκαστρίτσας 183, Σκριπερό, 49083, ΚΕΡΚΥΡΑΣ",
     "city": "Σκριπερό",
     "municipality": "Σκριπερό",
     "postalCode": "",
     "prefecture": "ΚΕΡΚΥΡΑΣ",
-    "phone": null,
-    "latitude": 37.99628,
-    "longitude": 23.69706,
+    "phone": "2663041111",
+    "latitude": 39.70039748,
+    "longitude": 19.77390012,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 22:00",
+    "status": "open",
+    "closesAt": "22:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "22:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "22:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -21290,25 +21296,24 @@
     "latitude": 38.3139945,
     "longitude": 26.13305124,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -21358,25 +21363,24 @@
     "latitude": 38.37278809,
     "longitude": 26.13343642,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -23371,25 +23375,24 @@
     "latitude": 37.99442939,
     "longitude": 23.34138968,
     "isFrequentDuty": false,
-    "operatingHours": "00:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -24130,12 +24133,23 @@
     "latitude": 36.2264279,
     "longitude": 27.8573148,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:30 – 08:30",
+    "status": "open",
+    "closesAt": "08:30:00",
     "dutyPeriods": [],
     "duties": {
-      "today": {},
+      "today": {
+        "is_on_duty": true,
+        "closes_at": "08:30:00",
+        "periods": [
+          {
+            "opens_at": "08:30:00",
+            "closes_at": "08:30:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
+      },
       "tomorrow": {
         "is_on_duty": true,
         "closes_at": "08:30:00",
@@ -24336,24 +24350,23 @@
     "longitude": 22.98072595,
     "isFrequentDuty": false,
     "operatingHours": "08:00 – 23:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "23:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "23:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -24369,25 +24382,24 @@
     "latitude": 38.37107058,
     "longitude": 26.13719746,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 20:30",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "20:30 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "20:30:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -26385,25 +26397,24 @@
     "latitude": 40.98630312,
     "longitude": 22.54245152,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -28156,25 +28167,24 @@
     "latitude": 40.2488442,
     "longitude": 23.69482782,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -30953,25 +30963,24 @@
     "latitude": 40.604212,
     "longitude": 22.967918,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 23:59",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "21:00 – 23:59",
+    "status": "open",
+    "closesAt": "23:59:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:59:00",
+        "periods": [
+          {
+            "opens_at": "21:00:00",
+            "closes_at": "23:59:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -31848,25 +31857,24 @@
     "latitude": 40.79191981,
     "longitude": 22.4113441,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -32712,12 +32720,23 @@
     "latitude": 37.79148102,
     "longitude": 23.8886466,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "21:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
-      "today": {},
+      "today": {
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "21:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
+      },
       "tomorrow": {
         "is_on_duty": true,
         "closes_at": "08:00:00",
@@ -35160,25 +35179,24 @@
     "latitude": 38.32086344,
     "longitude": 23.79487021,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 14:30 · 17:00 – 20:30",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -35639,24 +35657,23 @@
     "longitude": 22.74219099,
     "isFrequentDuty": false,
     "operatingHours": "00:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -39012,25 +39029,24 @@
     "latitude": 38.36838914,
     "longitude": 21.43293147,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -39046,25 +39062,24 @@
     "latitude": 35.50670945,
     "longitude": 27.21292334,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:30",
+    "status": "open",
+    "closesAt": "08:30:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:30:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:30:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -42094,25 +42109,24 @@
     "latitude": 37.224374,
     "longitude": 21.969735,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -42499,25 +42513,24 @@
     "latitude": 38.92080529,
     "longitude": 20.89165824,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -43857,25 +43870,24 @@
     "latitude": 35.33484663,
     "longitude": 25.09194398,
     "isFrequentDuty": false,
-    "operatingHours": "08:30 – 08:30",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:30",
+    "status": "open",
+    "closesAt": "08:30:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:30:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:30:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -45330,25 +45342,24 @@
     "latitude": 40.71276701,
     "longitude": 22.73085431,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 23:00",
+    "status": "open",
+    "closesAt": "23:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "23:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -47639,25 +47650,24 @@
     "latitude": 39.43156306,
     "longitude": 21.66472846,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -49055,24 +49065,23 @@
     "longitude": 22.80762157,
     "isFrequentDuty": false,
     "operatingHours": "08:00 – 22:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "22:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "22:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "22:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -51052,12 +51061,23 @@
     "latitude": 37.98713844,
     "longitude": 23.85047568,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 21:00",
+    "status": "open",
+    "closesAt": "21:00:00",
     "dutyPeriods": [],
     "duties": {
-      "today": {},
+      "today": {
+        "is_on_duty": true,
+        "closes_at": "21:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "21:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
+      },
       "tomorrow": {
         "is_on_duty": true,
         "closes_at": "21:00:00",
@@ -57753,25 +57773,24 @@
     "latitude": 37.93662979,
     "longitude": 23.64450904,
     "isFrequentDuty": true,
-    "operatingHours": "08:00 – 14:00 · 17:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -59014,12 +59033,23 @@
     "latitude": 36.79640489,
     "longitude": 21.95599101,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
-      "today": {},
+      "today": {
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
+      },
       "tomorrow": {
         "is_on_duty": true,
         "closes_at": "08:00:00",
@@ -61376,24 +61406,23 @@
     "longitude": 23.48550521,
     "isFrequentDuty": false,
     "operatingHours": "00:00 – 09:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "09:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "09:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "09:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -62426,25 +62455,24 @@
     "latitude": 37.40074565,
     "longitude": 22.13561788,
     "isFrequentDuty": false,
-    "operatingHours": "00:00 – 08:30",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:30 – 08:30",
+    "status": "open",
+    "closesAt": "08:30:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:30:00",
+        "periods": [
+          {
+            "opens_at": "08:30:00",
+            "closes_at": "08:30:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -62776,25 +62804,24 @@
     "latitude": 37.9651877,
     "longitude": 23.5007133,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "17:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "17:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -68000,25 +68027,24 @@
     "latitude": 37.91367968,
     "longitude": 23.72781547,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 14:00 · 17:00 – 20:30",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -68996,25 +69022,24 @@
     "latitude": 38.89808106,
     "longitude": 22.4324915,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 22:00",
+    "status": "open",
+    "closesAt": "22:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "22:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "22:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -72710,24 +72735,23 @@
     "longitude": 22.53452315,
     "isFrequentDuty": false,
     "operatingHours": "00:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -80348,24 +80372,23 @@
     "longitude": 23.76705401,
     "isFrequentDuty": false,
     "operatingHours": "08:00 – 23:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "23:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "23:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -83337,25 +83360,24 @@
     "latitude": 40.59811682,
     "longitude": 22.9710339,
     "isFrequentDuty": false,
-    "operatingHours": "08:30 – 14:30",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "21:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "21:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -84440,25 +84462,24 @@
     "latitude": 37.96280375,
     "longitude": 23.7293874,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 23:00",
+    "status": "open",
+    "closesAt": "23:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "23:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -85833,25 +85854,24 @@
     "latitude": 38.89910236,
     "longitude": 22.43226164,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "17:30 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "17:30:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -87857,25 +87877,24 @@
     "latitude": 37.94258118,
     "longitude": 23.65455247,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "17:00 – 23:00",
+    "status": "open",
+    "closesAt": "23:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:00:00",
+        "periods": [
+          {
+            "opens_at": "17:00:00",
+            "closes_at": "23:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -89265,25 +89284,24 @@
     "latitude": 37.94604493,
     "longitude": 23.64340522,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "17:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "17:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -89777,25 +89795,24 @@
     "latitude": 37.96583062,
     "longitude": 23.50897298,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -93269,25 +93286,24 @@
     "latitude": 38.97477535,
     "longitude": 26.36916399,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -93439,25 +93455,24 @@
     "latitude": 37.92916996,
     "longitude": 23.75955089,
     "isFrequentDuty": true,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "17:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "17:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -94081,25 +94096,24 @@
     "latitude": 37.94691849,
     "longitude": 24.00768035,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 14:00 · 17:00 – 20:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 21:00",
+    "status": "open",
+    "closesAt": "21:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "21:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "21:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -98968,25 +98982,24 @@
     "latitude": 37.99678233,
     "longitude": 23.34472843,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 14:00 · 17:00 – 21:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -100019,25 +100032,24 @@
     "latitude": 35.15015395,
     "longitude": 25.26468422,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -102864,24 +102876,23 @@
     "longitude": 23.00219517,
     "isFrequentDuty": false,
     "operatingHours": "08:00 – 22:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "22:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "22:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "22:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -105944,25 +105955,24 @@
     "latitude": 37.94997716,
     "longitude": 23.73678727,
     "isFrequentDuty": true,
-    "operatingHours": "08:00 – 21:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -107564,25 +107574,24 @@
     "latitude": 38.95315227,
     "longitude": 23.15166525,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -108661,25 +108670,24 @@
     "latitude": 38.89699568,
     "longitude": 22.43912265,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 14:00 · 17:30 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -109224,25 +109232,24 @@
     "latitude": 37.28916582,
     "longitude": 21.81773799,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -109663,25 +109670,24 @@
     "latitude": 38.26325014,
     "longitude": 21.74791378,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 21:00",
+    "status": "open",
+    "closesAt": "21:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "21:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "21:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -114034,12 +114040,23 @@
     "latitude": 37.90704013,
     "longitude": 23.87316132,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 21:00",
+    "status": "open",
+    "closesAt": "21:00:00",
     "dutyPeriods": [],
     "duties": {
-      "today": {},
+      "today": {
+        "is_on_duty": true,
+        "closes_at": "21:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "21:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
+      },
       "tomorrow": {
         "is_on_duty": true,
         "closes_at": "21:00:00",
@@ -116476,25 +116493,24 @@
     "latitude": 37.95533897,
     "longitude": 23.64101542,
     "isFrequentDuty": true,
-    "operatingHours": "08:00 – 14:00 · 17:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -117679,25 +117695,24 @@
     "latitude": 40.22048718,
     "longitude": 23.67224373,
     "isFrequentDuty": false,
-    "operatingHours": "00:00 – 08:00 · 09:00 – 14:00 · 17:00 – 20:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -120482,25 +120497,24 @@
     "latitude": 40.5989509,
     "longitude": 22.98762928,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 21:00",
+    "status": "open",
+    "closesAt": "21:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "21:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "21:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -124233,25 +124247,24 @@
     "latitude": 39.42773865,
     "longitude": 21.66405463,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -127720,25 +127733,24 @@
     "latitude": 35.50670945,
     "longitude": 27.21292334,
     "isFrequentDuty": false,
-    "operatingHours": "00:00 – 08:30",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:30 – 08:30",
+    "status": "open",
+    "closesAt": "08:30:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:30:00",
+        "periods": [
+          {
+            "opens_at": "08:30:00",
+            "closes_at": "08:30:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -133475,25 +133487,24 @@
     "latitude": 38.0106157,
     "longitude": 22.7512451,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -137774,25 +137785,24 @@
     "latitude": 38.21955057,
     "longitude": 21.74150664,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 21:00",
+    "status": "open",
+    "closesAt": "21:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "21:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "21:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -140445,25 +140455,24 @@
     "latitude": 38.24871866,
     "longitude": 21.73636471,
     "isFrequentDuty": true,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 21:00",
+    "status": "open",
+    "closesAt": "21:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "21:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "21:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -142119,25 +142128,24 @@
     "latitude": 39.591489,
     "longitude": 22.06932966,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 14:00 · 17:30 – 21:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -144251,35 +144259,34 @@
   {
     "id": "xrtJFaLySsabzF-nVLIV0Q",
     "handle": "marmara-iro-polyxeni-k-athina-neos-kosmos",
-    "name": "MARMARA IRO POLYXENI K ATHINA NEOS KOSMOS",
-    "address": "Ελλάδα",
-    "city": "Ελλάδα",
+    "name": "Μαρμαρά Ηρώ - Πολυξένη Κ.",
+    "address": "Γουναράκη 2 & Σαρκουδινού 131, Αθήνα - Νέος Κόσμος, 11744, ΑΤΤΙΚΗΣ",
+    "city": "Αθήνα - Νέος Κόσμος",
     "municipality": "Ελλάδα",
     "postalCode": "",
     "prefecture": "ΕΛΛΑΔΑ",
-    "phone": null,
-    "latitude": 38.0059,
-    "longitude": 23.69802,
+    "phone": "2109022100",
+    "latitude": 37.95168287,
+    "longitude": 23.72209799,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 23:00",
+    "status": "open",
+    "closesAt": "23:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "23:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -144876,12 +144883,23 @@
     "latitude": 38.073885,
     "longitude": 23.5005557,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 14:30",
+    "status": "open",
+    "closesAt": "14:30:00",
     "dutyPeriods": [],
     "duties": {
-      "today": {},
+      "today": {
+        "is_on_duty": true,
+        "closes_at": "14:30:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "14:30:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
+      },
       "tomorrow": {
         "is_on_duty": true,
         "closes_at": "14:30:00",
@@ -145048,25 +145066,24 @@
     "latitude": 40.52540467,
     "longitude": 22.2041578,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -145869,25 +145886,24 @@
     "latitude": 40.46718022,
     "longitude": 22.99064859,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 23:00",
+    "status": "open",
+    "closesAt": "23:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "23:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -148434,25 +148450,24 @@
     "latitude": 37.56959844,
     "longitude": 22.80684902,
     "isFrequentDuty": false,
-    "operatingHours": "00:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -149946,25 +149961,24 @@
     "latitude": 40.61139452,
     "longitude": 22.98589296,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "21:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "21:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -151803,25 +151817,24 @@
     "latitude": 37.94480648,
     "longitude": 23.65733045,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 14:00 · 17:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -158801,25 +158814,24 @@
     "latitude": 38.24704846,
     "longitude": 22.08312952,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 22:00",
+    "status": "open",
+    "closesAt": "22:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "22:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "22:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -160137,25 +160149,24 @@
     "latitude": 37.9317285,
     "longitude": 23.64210887,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "17:00 – 23:00",
+    "status": "open",
+    "closesAt": "23:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:00:00",
+        "periods": [
+          {
+            "opens_at": "17:00:00",
+            "closes_at": "23:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -165536,25 +165547,24 @@
     "latitude": 38.23929882,
     "longitude": 21.72965346,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "21:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "21:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -166608,25 +166618,24 @@
     "latitude": 40.76769307,
     "longitude": 22.15667968,
     "isFrequentDuty": false,
-    "operatingHours": "00:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -167431,24 +167440,23 @@
     "longitude": 21.67834572,
     "isFrequentDuty": false,
     "operatingHours": "09:00 – 21:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "21:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "21:00:00",
+        "periods": [
+          {
+            "opens_at": "09:00:00",
+            "closes_at": "21:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -170560,25 +170568,24 @@
     "latitude": 40.52896512,
     "longitude": 22.20372037,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 14:30",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "14:30 – 21:00",
+    "status": "open",
+    "closesAt": "21:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "21:00:00",
+        "periods": [
+          {
+            "opens_at": "14:30:00",
+            "closes_at": "21:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -171500,24 +171507,23 @@
     "longitude": 26.13214141,
     "isFrequentDuty": false,
     "operatingHours": "08:00 – 20:30",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "20:30:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "20:30:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "20:30:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -172456,25 +172462,24 @@
     "latitude": 38.25067839,
     "longitude": 22.08137719,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "22:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "22:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -173486,25 +173491,24 @@
     "latitude": 37.98781994,
     "longitude": 23.66817674,
     "isFrequentDuty": false,
-    "operatingHours": "17:30 – 20:30",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "17:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "17:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -175895,25 +175899,24 @@
     "latitude": 38.25059344,
     "longitude": 22.08942425,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 14:00 · 22:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -176132,25 +176135,24 @@
     "latitude": 38.39343044,
     "longitude": 21.83114627,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -176434,25 +176436,24 @@
     "latitude": 37.97692865,
     "longitude": 23.73409499,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 21:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 23:00",
+    "status": "open",
+    "closesAt": "23:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "23:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -182468,25 +182469,24 @@
     "latitude": 37.96386369,
     "longitude": 23.72783526,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 21:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -183197,24 +183197,23 @@
     "longitude": 21.46303544,
     "isFrequentDuty": false,
     "operatingHours": "00:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -184022,25 +184021,24 @@
     "latitude": 37.86177051,
     "longitude": 23.75505209,
     "isFrequentDuty": true,
-    "operatingHours": "08:00 – 21:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "17:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "17:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -184714,24 +184712,23 @@
     "longitude": 23.17766837,
     "isFrequentDuty": false,
     "operatingHours": "00:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -189683,24 +189680,23 @@
     "longitude": 21.5321159,
     "isFrequentDuty": false,
     "operatingHours": "00:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -193191,25 +193187,24 @@
     "latitude": 40.79371585,
     "longitude": 22.4122495,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -194110,25 +194105,24 @@
     "latitude": 37.15707542,
     "longitude": 21.58416045,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -194632,24 +194626,23 @@
     "longitude": 23.69667633,
     "isFrequentDuty": false,
     "operatingHours": "08:00 – 23:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "23:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "23:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -195141,25 +195134,24 @@
     "latitude": 38.14127635,
     "longitude": 23.85929106,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -196525,25 +196517,24 @@
     "latitude": 40.77947964,
     "longitude": 21.40659647,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -197966,25 +197957,24 @@
     "latitude": 35.3259066,
     "longitude": 25.27773991,
     "isFrequentDuty": false,
-    "operatingHours": "22:00 – 08:30",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:30",
+    "status": "open",
+    "closesAt": "08:30:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:30:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:30:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -203714,25 +203704,24 @@
     "latitude": 37.91812075,
     "longitude": 23.73469366,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 21:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 23:00",
+    "status": "open",
+    "closesAt": "23:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "23:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -207348,25 +207337,24 @@
     "latitude": 36.2264279,
     "longitude": 27.8573148,
     "isFrequentDuty": false,
-    "operatingHours": "08:30 – 08:30",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:30",
+    "status": "open",
+    "closesAt": "08:30:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:30:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:30:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -209964,25 +209952,24 @@
     "latitude": 40.5257621,
     "longitude": 22.20397118,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "19:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "19:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -213431,25 +213418,24 @@
     "latitude": 38.57770249,
     "longitude": 23.64202629,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -214558,25 +214544,24 @@
     "latitude": 38.05271761,
     "longitude": 23.52307359,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -217371,25 +217356,24 @@
     "latitude": 36.82425894,
     "longitude": 22.28112009,
     "isFrequentDuty": false,
-    "operatingHours": "00:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -220188,24 +220172,23 @@
     "longitude": 21.45029669,
     "isFrequentDuty": false,
     "operatingHours": "00:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -221215,25 +221198,24 @@
     "latitude": 40.76739727,
     "longitude": 22.15677079,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -223106,25 +223088,24 @@
     "latitude": 37.40106816,
     "longitude": 22.13663791,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:30",
+    "status": "open",
+    "closesAt": "08:30:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:30:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:30:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -231443,12 +231424,23 @@
     "latitude": 37.59241624,
     "longitude": 21.62115046,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
-      "today": {},
+      "today": {
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
+      },
       "tomorrow": {
         "is_on_duty": true,
         "closes_at": "08:00:00",
@@ -233159,25 +233151,24 @@
     "latitude": 37.94691849,
     "longitude": 24.00768035,
     "isFrequentDuty": false,
-    "operatingHours": "08:30 – 14:00 · 17:00 – 20:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -233903,25 +233894,24 @@
     "latitude": 37.06720265,
     "longitude": 21.63622836,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -234930,25 +234920,24 @@
     "latitude": 38.23411459,
     "longitude": 21.75383968,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -236217,25 +236206,24 @@
     "latitude": 37.83567657,
     "longitude": 23.79036916,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 21:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 23:00",
+    "status": "open",
+    "closesAt": "23:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "23:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -241236,12 +241224,23 @@
     "latitude": 38.52775999,
     "longitude": 22.37681253,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
-      "today": {},
+      "today": {
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
+      },
       "tomorrow": {
         "is_on_duty": true,
         "closes_at": "08:00:00",
@@ -241437,25 +241436,24 @@
     "latitude": 37.5687501,
     "longitude": 22.806738,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -242863,25 +242861,24 @@
     "latitude": 38.24568506,
     "longitude": 21.735122,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 21:00",
+    "status": "open",
+    "closesAt": "21:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "21:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "21:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -243065,24 +243062,23 @@
     "longitude": 23.01606185,
     "isFrequentDuty": false,
     "operatingHours": "08:30 – 21:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "21:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "21:00:00",
+        "periods": [
+          {
+            "opens_at": "08:30:00",
+            "closes_at": "21:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -245045,24 +245041,23 @@
     "longitude": 22.38162938,
     "isFrequentDuty": false,
     "operatingHours": "00:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -245778,25 +245773,24 @@
     "latitude": 37.8705158,
     "longitude": 23.76519914,
     "isFrequentDuty": true,
-    "operatingHours": "08:00 – 21:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -247145,25 +247139,24 @@
     "latitude": 37.97473411,
     "longitude": 23.76594922,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 21:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 23:00",
+    "status": "open",
+    "closesAt": "23:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "23:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -248449,25 +248442,24 @@
     "latitude": 40.52671028,
     "longitude": 22.20527987,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 14:30",
+    "status": "open",
+    "closesAt": "14:30:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "14:30:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "14:30:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -250238,25 +250230,24 @@
     "latitude": 37.990335,
     "longitude": 23.77032971,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 21:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 23:00",
+    "status": "open",
+    "closesAt": "23:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "23:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -254203,25 +254194,24 @@
     "latitude": 38.23603564,
     "longitude": 21.74594339,
     "isFrequentDuty": true,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 21:00",
+    "status": "open",
+    "closesAt": "21:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "21:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "21:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -254680,25 +254670,24 @@
     "latitude": 37.10344918,
     "longitude": 25.37514174,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -256365,25 +256354,24 @@
     "latitude": 37.96266188,
     "longitude": 23.49077978,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 17:00",
+    "status": "open",
+    "closesAt": "17:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "17:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "17:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -257297,25 +257285,24 @@
     "latitude": 37.74851778,
     "longitude": 26.9826272,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "17:30 – 22:00",
+    "status": "open",
+    "closesAt": "22:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "22:00:00",
+        "periods": [
+          {
+            "opens_at": "17:30:00",
+            "closes_at": "22:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -257537,25 +257524,24 @@
     "latitude": 40.51924407,
     "longitude": 22.39909041,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -257843,12 +257829,23 @@
     "latitude": 38.41074496,
     "longitude": 24.03805936,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
-      "today": {},
+      "today": {
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
+      },
       "tomorrow": {
         "is_on_duty": true,
         "closes_at": "08:00:00",
@@ -258428,25 +258425,24 @@
     "latitude": 38.31918973,
     "longitude": 23.31859207,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -261308,12 +261304,23 @@
     "latitude": 38.41922746,
     "longitude": 22.52754428,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
-      "today": {},
+      "today": {
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
+      },
       "tomorrow": {
         "is_on_duty": true,
         "closes_at": "08:00:00",
@@ -263232,25 +263239,24 @@
     "latitude": 38.36973049,
     "longitude": 21.43041197,
     "isFrequentDuty": false,
-    "operatingHours": "00:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -265147,25 +265153,24 @@
     "latitude": 40.98630312,
     "longitude": 22.54245152,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -266199,24 +266204,23 @@
     "longitude": 22.57863461,
     "isFrequentDuty": false,
     "operatingHours": "00:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -268795,24 +268799,23 @@
     "longitude": 21.64773845,
     "isFrequentDuty": false,
     "operatingHours": "00:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -269286,25 +269289,24 @@
     "latitude": 40.59001889,
     "longitude": 22.97172693,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 21:00",
+    "status": "open",
+    "closesAt": "21:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "21:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "21:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -271042,25 +271044,24 @@
     "latitude": 40.59952802,
     "longitude": 22.97052989,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 21:00",
+    "status": "open",
+    "closesAt": "21:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "21:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "21:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -272204,24 +272205,23 @@
     "longitude": 26.13305124,
     "isFrequentDuty": false,
     "operatingHours": "00:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -272506,25 +272506,24 @@
     "latitude": 38.2595978,
     "longitude": 21.73886122,
     "isFrequentDuty": true,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 02:00",
+    "status": "open",
+    "closesAt": "02:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "02:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "02:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -273130,25 +273129,24 @@
     "latitude": 37.82472732,
     "longitude": 22.65805638,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -273266,25 +273264,24 @@
     "latitude": 38.01079307,
     "longitude": 22.75012579,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -275862,25 +275859,24 @@
     "latitude": 40.3149022,
     "longitude": 22.58631743,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -281203,24 +281199,23 @@
     "longitude": 21.24726276,
     "isFrequentDuty": false,
     "operatingHours": "00:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -285698,12 +285693,23 @@
     "latitude": 36.84886854,
     "longitude": 21.92273233,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
-      "today": {},
+      "today": {
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
+      },
       "tomorrow": {
         "is_on_duty": true,
         "closes_at": "08:00:00",
@@ -286047,25 +286053,24 @@
     "latitude": 38.00056376,
     "longitude": 23.68109237,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -286352,9 +286357,9 @@
     "latitude": 37.87855877,
     "longitude": 23.76341681,
     "isFrequentDuty": true,
-    "operatingHours": "08:00 – 15:00 · 15:30 – 21:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "17:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [
       {
         "opensAt": null,
@@ -286364,19 +286369,18 @@
     ],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "17:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -288277,25 +288281,24 @@
     "latitude": 38.23855817,
     "longitude": 21.75046777,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "21:00 – 02:00",
+    "status": "open",
+    "closesAt": "02:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "02:00:00",
+        "periods": [
+          {
+            "opens_at": "21:00:00",
+            "closes_at": "02:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -288953,25 +288956,24 @@
     "latitude": 37.94002591,
     "longitude": 23.64096473,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "17:00 – 23:00",
+    "status": "open",
+    "closesAt": "23:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:00:00",
+        "periods": [
+          {
+            "opens_at": "17:00:00",
+            "closes_at": "23:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -290278,25 +290280,24 @@
     "latitude": 39.66387796,
     "longitude": 22.39791109,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -291093,25 +291094,24 @@
     "latitude": 38.30167162,
     "longitude": 23.31116205,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -293983,25 +293983,24 @@
     "latitude": 39.42307978,
     "longitude": 20.06251408,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -297278,25 +297277,24 @@
     "latitude": 40.46461675,
     "longitude": 22.86117732,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 23:59",
+    "status": "open",
+    "closesAt": "23:59:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "23:59:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "23:59:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -305122,25 +305120,24 @@
     "latitude": 40.77956419,
     "longitude": 21.40755296,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -307567,25 +307564,24 @@
     "latitude": 37.9802413,
     "longitude": 23.77069138,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -310069,25 +310065,24 @@
     "latitude": 38.53563233,
     "longitude": 21.08211289,
     "isFrequentDuty": false,
-    "operatingHours": "08:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -311226,25 +311221,24 @@
     "latitude": 37.8805207,
     "longitude": 23.76093723,
     "isFrequentDuty": true,
-    "operatingHours": "08:00 – 14:30 · 16:30 – 21:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -314079,24 +314073,23 @@
     "latitude": 37.9404296,
     "longitude": 23.64930472,
     "isFrequentDuty": true,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "17:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "17:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -315709,24 +315702,23 @@
     "latitude": 40.22272078,
     "longitude": 23.66886139,
     "isFrequentDuty": true,
-    "operatingHours": "08:00 – 08:00",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
@@ -322148,24 +322140,23 @@
     "latitude": 38.23202594,
     "longitude": 21.72959409,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "08:00 – 21:00",
+    "status": "open",
+    "closesAt": "21:00:00",
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "21:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "21:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
-      "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      }
+      "tomorrow": {}
     }
   },
   {
