@@ -127204,24 +127204,23 @@
     "latitude": 38.86566287,
     "longitude": 21.1729038,
     "isFrequentDuty": false,
-    "operatingHours": "00:00 – 08:00",
+    "operatingHours": "—",
     "status": "scheduled",
     "closesAt": null,
     "dutyPeriods": [],
     "duties": {
-      "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      },
+      "today": {},
       "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-30"
+          }
+        ],
+        "observed_at": null
       }
     }
   },
@@ -210972,24 +210971,23 @@
     "latitude": 39.47389869,
     "longitude": 21.07942272,
     "isFrequentDuty": false,
-    "operatingHours": "00:00 – 08:00",
+    "operatingHours": "—",
     "status": "scheduled",
     "closesAt": null,
     "dutyPeriods": [],
     "duties": {
-      "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
-      },
+      "today": {},
       "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "08:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-30"
+          }
+        ],
+        "observed_at": null
       }
     }
   },
@@ -307222,24 +307220,34 @@
     "latitude": 38.85930714,
     "longitude": 21.16492855,
     "isFrequentDuty": false,
-    "operatingHours": "—",
-    "status": "scheduled",
-    "closesAt": null,
+    "operatingHours": "00:00 – 08:00",
+    "status": "open",
+    "closesAt": "08:00:00",
     "dutyPeriods": [],
     "duties": {
       "today": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-29"
+          }
+        ],
+        "observed_at": null
       },
       "tomorrow": {
-        "is_on_duty": false,
-        "closes_at": null,
-        "periods": [],
-        "observed_at": null,
-        "data_status": "fresh"
+        "is_on_duty": true,
+        "closes_at": "08:00:00",
+        "periods": [
+          {
+            "opens_at": "00:00:00",
+            "closes_at": "08:00:00",
+            "date": "2026-11-30"
+          }
+        ],
+        "observed_at": null
       }
     }
   },
